@@ -1,0 +1,14 @@
+int add(int x, int y) {
+    return x + y;
+}
+
+float multiply(float a, float b) {
+    return a * b;
+}
+
+int main() {
+    int r1 = add(10, 20);
+    float r2 = multiply(2.5, 3.0);
+    
+    return 0;
+}

@@ -1,0 +1,37 @@
+int main() {
+
+    // 测试嵌套控制结构和作用域
+    int x = 5;
+    
+    if (x > 0) {
+        int y = 10;
+        
+        // 嵌套 while 循环
+        while (y > 0) {
+            // 嵌套 if 语句
+            if (y % 2 == 0) {
+                int temp = y / 2;
+            }
+            y = y - 1;
+        }
+        
+        // 多层嵌套测试
+        int z = 3;
+        while (z > 0) {
+            if (z == 2) {
+                int inner = 100;
+                if (inner > 50) {
+                    int deepest = 1;
+                }
+            }
+            z = z - 1;
+        }
+    }
+    
+    // y, z 在这里不可见，这是作用域测试
+    // 在外层定义同名变量，测试作用域隔离
+    int y = 999;
+    int z = 888;
+    
+    return 0;
+}

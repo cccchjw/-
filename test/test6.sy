@@ -1,0 +1,8 @@
+int main() {
+
+    int dec = 123;
+    int oct = 0123;     // 八进制
+    int hex = 0x1A3F;   // 十六进制
+    
+    return 0;
+}

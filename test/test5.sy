@@ -1,0 +1,49 @@
+int main() {
+    // 1. 算术运算测试
+    int a = 10 + 20 * 3 / 2 - 5 % 3;
+    int b = a * 2 + 10;
+    
+    // 2. 关系运算测试 (在条件表达式中)
+    int result1 = 0;
+    if (a > b) {
+        result1 = 1;
+    }
+    if (a < b) {
+        result1 = 2;
+    }
+    if (a >= 30) {
+        result1 = 3;
+    }
+    if (b <= 100) {
+        result1 = 4;
+    }
+    if (a == 37) {
+        result1 = 5;
+    }
+    if (a != b) {
+        result1 = 6;
+    }
+    
+    // 3. 逻辑运算测试 (在条件表达式中)
+    int result2 = 0;
+    if (a > 0 && b > 0) {
+        result2 = 1;
+    }
+    if (a < 0 || b > 0) {
+        result2 = 2;
+    }
+    if (!result1) {
+        result2 = 3;
+    }
+    if (a > 0 && b > 0 || result1) {
+        result2 = 4;
+    }
+    
+    // 4. 隐式类型转换测试
+    float f = 3;
+    int i = f + 2.5;
+    float g = i * 2;
+    int j = g;
+    
+    return 0;
+}
